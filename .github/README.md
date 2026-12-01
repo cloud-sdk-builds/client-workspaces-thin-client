@@ -1,12 +1,12 @@
 # 🟡 Community Browser CDN Build – JavaScript SDK Client Package
 
 This repository provides a **community-maintained, browser-ready distribution** of the npm module
-[`@aws-sdk/client-workspaces-thin-client`](https://www.npmjs.com/package/@aws-sdk/client-workspaces-thin-client/v/3.1180.0).
+[`@aws-sdk/client-workspaces-thin-client`](https://www.npmjs.com/package/@aws-sdk/client-workspaces-thin-client/v/3.1181.0).
 
 Refer to the links below for detailed documentation:
 - All Services - [https://cloud-sdk-builds.github.io](https://cloud-sdk-builds.github.io/)
 - @aws-sdk/client-workspaces-thin-client - [https://cloud-sdk-builds.github.io/?sdk=client-workspaces-thin-client](https://cloud-sdk-builds.github.io/?sdk=client-workspaces-thin-client)
-- @aws-sdk/client-workspaces-thin-client v3.1180.0 - [https://cloud-sdk-builds.github.io/?sdk=client-workspaces-thin-client&version=3.1180.0](https://cloud-sdk-builds.github.io/?sdk=client-workspaces-thin-client&version=3.1180.0)
+- @aws-sdk/client-workspaces-thin-client v3.1181.0 - [https://cloud-sdk-builds.github.io/?sdk=client-workspaces-thin-client&version=3.1181.0](https://cloud-sdk-builds.github.io/?sdk=client-workspaces-thin-client&version=3.1181.0)
 
 Each package is **automatically built and published to a CDN**, allowing developers to use the SDK client **directly in browsers** with **zero bundling or build steps**.
 
@@ -33,13 +33,13 @@ You can use this package directly in the browser via **jsDelivr** using an **imp
 CDN URL
 
 ```text
-https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-workspaces-thin-client@3.1180.0/index.min.mjs
+https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-workspaces-thin-client@3.1181.0/index.min.mjs
 ```
 
 SRI SHA Hash
 
 ```text
-sha384-PTs72GJ8ePELq0ZDuv0taJUCmL1uFQYzEcbhMgfmhhmMuEjmM/E659n6khCwkawM
+sha384-5bVXLBn1cyZd3mGq5j0pgCp7S3K+Y7XA5T6/BMB2knHFjqbG0/F0Xr5mU8Lgw8Q3
 ```
 
 ### 📌 Latest Version
@@ -66,10 +66,10 @@ ImportMap
 <script type="importmap">
       {
         "imports": {
-            "@aws-sdk/client-workspaces-thin-client": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-workspaces-thin-client@3.1180.0/index.min.mjs"
+            "@aws-sdk/client-workspaces-thin-client": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-workspaces-thin-client@3.1181.0/index.min.mjs"
         },
           "integrity": {
-            "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-workspaces-thin-client@3.1180.0/index.min.mjs": "sha384-PTs72GJ8ePELq0ZDuv0taJUCmL1uFQYzEcbhMgfmhhmMuEjmM/E659n6khCwkawM"
+            "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-workspaces-thin-client@3.1181.0/index.min.mjs": "sha384-5bVXLBn1cyZd3mGq5j0pgCp7S3K+Y7XA5T6/BMB2knHFjqbG0/F0Xr5mU8Lgw8Q3"
         }
       }
 </script>
@@ -86,10 +86,10 @@ Full Importmap Example
             <script type="importmap">
                   {
                     "imports": {
-                        "@aws-sdk/client-workspaces-thin-client": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-workspaces-thin-client@3.1180.0/index.min.mjs"
+                        "@aws-sdk/client-workspaces-thin-client": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-workspaces-thin-client@3.1181.0/index.min.mjs"
                     },
                       "integrity": {
-                        "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-workspaces-thin-client@3.1180.0/index.min.mjs": "sha384-PTs72GJ8ePELq0ZDuv0taJUCmL1uFQYzEcbhMgfmhhmMuEjmM/E659n6khCwkawM"
+                        "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-workspaces-thin-client@3.1181.0/index.min.mjs": "sha384-5bVXLBn1cyZd3mGq5j0pgCp7S3K+Y7XA5T6/BMB2knHFjqbG0/F0Xr5mU8Lgw8Q3"
                     }
                   }
             </script>
@@ -156,7 +156,7 @@ Replace
 
 When using CDN builds in production environments:
 
-* Always pin to a specific version (`@3.1180.0`)
+* Always pin to a specific version (`@3.1181.0`)
 * Avoid using `latest` in production to prevent unexpected breaking changes
 
 ---
@@ -176,7 +176,7 @@ https://github.com/cloud-sdk-builds/.github/issues
 This distribution follows the license terms included in the repository:
 
 ```
-https://github.com/cloud-sdk-builds/client-workspaces-thin-client/blob/refs/tags/3.1180.0/LICENSE
+https://github.com/cloud-sdk-builds/client-workspaces-thin-client/blob/refs/tags/3.1181.0/LICENSE
 ```
 
 ---
